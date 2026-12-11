@@ -61,6 +61,7 @@ bundle exec jekyll serve
 
 ## Content Updates
 
-- Resume PDF located at `docs/jborthwick_resume_2025.pdf`
+- Résumé source is `resume.html` (US Letter, sized in points). After editing it, regenerate the PDF with `swift tools/export_resume.swift`, which writes `docs/jborthwick_resume.pdf` and warns if content runs past one page
+- Keep the phone number and street address off the public résumé
 - Portfolio sections ordered in nav by prominence/recency
 - Each project section uses `<h3 id="project-id">` for navigation targeting
