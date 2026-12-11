@@ -56,7 +56,8 @@ bundle exec jekyll serve
 - Use `<span class="highlight">` for emphasized text within paragraphs
 - Images use `article-img-large` class, with optional `series` or `long` modifiers
 - Navigation links use anchor IDs (`#medium`, `#meta`, `#tenpercent`, etc.)
-- Keep image filenames descriptive (e.g., `sqsphero_tph_1@2x.jpg`, `medium_tk_hero.jpg`)
+- Keep image filenames descriptive (e.g., `sqsphero_tph_1@2x.jpg`, `medium_tk_1.jpg`)
+- New images: keep the original in `images_src/`, and put a compressed copy in `images/` (`sips -Z 1600 -s formatOptions 60` works well; large images display up to ~1150px wide)
 
 ## Content Updates
 
