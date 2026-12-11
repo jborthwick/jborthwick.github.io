@@ -140,16 +140,20 @@ article.text {
     max-width: 100%;
     border-radius: 10px; }
 
+  /* Large images break out of the text column by up to 25% on each side,
+     but never past 2rem from the window edge. (50% - 50vw is the distance
+     from the column edge to the window edge.) */
   article.text div.article-img-large {
-    margin: 0 -25%;
+    margin: 0 max(-25%, calc(50% - 50vw + 2rem));
     padding: 1.6rem 0;
     text-align: center;  }
 
     @media screen and (max-width: 42em) {
 
+      /* Phones: full bleed, exactly edge to edge. */
       article.text div.article-img-large {
-        margin-left: -6%;
-        margin-right: -6%;
+        margin-left: calc(50% - 50vw);
+        margin-right: calc(50% - 50vw);
         padding: 1.6rem 0; }
 
       article.text div.article-img-large img {
@@ -158,12 +162,12 @@ article.text {
     }
 
   article.text div.article-img-large.long {
-    margin: 0 -10%; }
+    margin: 0 max(-10%, calc(50% - 50vw + 2rem)); }
 
     @media screen and (max-width: 42em) {
 
       article.text div.article-img-large.long {
-        margin: 0 -6%; }
+        margin: 0 calc(50% - 50vw); }
 
     }
 
@@ -183,7 +187,7 @@ article.text {
     @media screen and (max-width: 42em) {
 
       article.text div.article-img-large.series {
-        margin: 0 -6%;
+        margin: 0 calc(50% - 50vw);
         padding: 0;
       }
 
