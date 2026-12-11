@@ -171,10 +171,12 @@ article.text {
 
     }
 
+  /* Block images stack with no gap between them. */
   article.text div.article-img-large.series img {
+    display: block;
+    margin: 0 auto;
     border-radius: initial;
-    padding-bottom: 0;
-    margin-bottom: -8px; }
+    padding-bottom: 0; }
 
   article.text div.article-img-large.series > :first-child {
     border-top-left-radius: 10px !important;
